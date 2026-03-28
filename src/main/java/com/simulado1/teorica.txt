@@ -1,0 +1,40 @@
+(a) Um atributo declarado como final pode ter seu valor alterado após a inicialização
+FALSA.
+final significa que o valor não pode ser alterado depois de atribuído. Ele só pode ser atribuído uma vez (no construtor ou na declaração).
+
+(b) Uma classe B possui dois atributos de tipo B. Esta classe cria uma estrutura de uma árvore binária
+VERDADEIRA.
+
+(c) O modificador static impede o acesso de um atributo de fora de uma classe.
+FALSA.
+Quem controla acesso é public, private, protected.
+static só significa que o atributo pertence à classe e não ao objeto.
+
+(d) Um método setter dá acesso de escrita a um método
+FALSA.
+Setter dá acesso de escrita a um atributo, não a um método
+
+(e) É uma má prática ter métodos públicos
+FALSA.
+Não é má prática. Métodos públicos são necessários para interface da classe.
+Má prática é deixar atributos públicos.
+
+(f) O valor de uma enum é sempre público
+VERDADEIRA.
+Os valores de enum são implicitamente public static final.
+
+(g) Um inteiro é um tipo primitivo
+VERDADEIRA.
+int é tipo primitivo em Java.
+
+(h) Não é possível existir um método que possua um parâmetro de tipo String[].
+FALSA.
+É possível sim:
+
+(i) O atributo out da classe System é estático e público.
+VERDADEIRA.
+System.out é: public static PrintStream out;
+
+(j) Um atributo String sempre terá o valor padrão "" (String vazia) na ausência de construtores.
+FALSA.
+O valor padrão de String é null, não "".
